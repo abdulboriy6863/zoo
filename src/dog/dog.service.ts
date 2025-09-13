@@ -9,4 +9,8 @@ export class DogService {
   public intraduce(): string {
     return 'My name is REX!';
   }
+
+  public modifyName(): string {
+    return 'Successfully modified';
+  }
 }
